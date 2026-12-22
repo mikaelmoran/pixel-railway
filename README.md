@@ -61,13 +61,19 @@ The landscape editor is included. Open it with **Landscape Editor…** under Opt
 
 ## Pro
 
-**Coming soon.** Pro unlocks all 12 landscapes, and lets you save your own and watch them in the screen saver. You can already try everything in the editor for free.
+Pro unlocks all 12 landscapes, and lets you save your own and watch them in the screen saver. The key is permanent, works on two Macs and needs no account. You can try everything in the editor for free first.
 
-It is not on sale yet. To hear when it is, click **Watch > Custom > Releases** at the top of this page.
+**[Buy Pro – 45 kr](https://buy.polar.sh/polar_cl_Bpve3ABoid49y2MMoiC6W2MePubUuN6qNGe5z1sijPn)** – your key is sent by email right after purchase.
+
+1. Install the free version (0.5 or later) and open Options in System Settings > Screen Saver.
+2. Paste your key (it starts with `RAIL-`). The Mac is activated right away.
+
+Getting a new Mac? Click **Deactivate…** under Options on the old one, or deactivate it in the [customer portal](https://polar.sh/moran-software/portal), then paste the key on the new Mac.
 
 ## Privacy
 
 - Your landscapes stay on your Mac.
+- With a Pro key, the app sends a Mac ID to Polar when you activate and about once a day after that, together with your key, so the key works on at most two Macs. When you activate, it also sends your Mac's name and the app version. The Mac ID is a short code calculated from your Mac's hardware ID, which cannot be read back from it. Without Pro, nothing about your Mac is sent.
 - To show the weather, the app asks MET Norway's service for a forecast. MET logs the city's rough location and your IP address. You can turn the weather off under Options.
 - The default city comes from your Mac's time zone, and city search happens on your Mac.
 
