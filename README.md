@@ -70,6 +70,8 @@ Pro unlocks all 12 landscapes, and lets you save your own and watch them in the 
 
 Getting a new Mac? Click **Deactivate…** under Options on the old one, or deactivate it in the [customer portal](https://polar.sh/moran-software/portal), then paste the key on the new Mac.
 
+Pro needs an internet connection at least once every 30 days.
+
 ## Privacy
 
 - Your landscapes stay on your Mac.
