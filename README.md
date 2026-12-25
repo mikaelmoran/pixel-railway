@@ -63,7 +63,7 @@ The landscape editor is included. Open it with **Landscape Editor…** under Opt
 
 Pro unlocks all 12 landscapes, and lets you save your own and watch them in the screen saver. The key is permanent, works on two Macs and needs no account. You can try everything in the editor for free first.
 
-**[Buy Pro – 45 kr](https://buy.polar.sh/polar_cl_Bpve3ABoid49y2MMoiC6W2MePubUuN6qNGe5z1sijPn)** – your key is sent by email right after purchase.
+**[Buy Pro – $4.49 / €4.49 / 45 kr](https://buy.polar.sh/polar_cl_Bpve3ABoid49y2MMoiC6W2MePubUuN6qNGe5z1sijPn)** – your key is sent by email right after purchase.
 
 1. Install the free version (0.5 or later) and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `RAIL-`). The Mac is activated right away.
