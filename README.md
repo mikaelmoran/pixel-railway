@@ -15,7 +15,7 @@ Requires macOS 13 or later. Built for Intel and Apple silicon.
 1. Unzip the file and double-click **Pixel Railway.saver**.
 2. Choose **Pixel Railway** in System Settings > Screen Saver.
 
-macOS may show a security warning the first time, because the app is not notarized by Apple yet. If so, open System Settings > Privacy & Security and click **Open Anyway**.
+The download is signed and notarized by Apple.
 
 ## A room that knows what time it is
 
